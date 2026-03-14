@@ -6,7 +6,7 @@
     "start:client": "vite"
   },
   "devDependencies": {
-    "vite": "^7.1.4"
+    "vite": "^7.1.11"
   },
   "dependencies": {
     "better-auth": "workspace:*",
